@@ -7,4 +7,8 @@ edition = "2024"
 name = "first"
 path = "src/bin/first.rs"
 
+[[bin]]
+name = "second"
+path = "src/bin/second.rs"
+
 [dependencies]
