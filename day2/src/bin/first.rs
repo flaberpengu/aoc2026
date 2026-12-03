@@ -1,7 +1,7 @@
 use std::collections::HashMap;
 use std::fs;
 
-const FILE_PATH: &str = &"input.txt";
+const FILE_PATH: &str = "input.txt";
 
 fn main() {
     let contents = fs::read_to_string(FILE_PATH).expect("Unable to read file");
